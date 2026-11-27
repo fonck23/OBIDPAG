@@ -1,0 +1,182 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf8f5;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: linear-gradient(135deg, #fce4ec, #f8bbd0);
+    color: #5c3a42;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+/* MENÚ */
+nav {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #6b6b6b;
+    text-decoration: none;
+    padding: 15px 0;
+    font-weight: 600;
+}
+
+nav a:hover {
+    background-color: #d81b60;
+}
+
+/* CONTENIDO */
+main {
+    width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    padding: 40px;
+    margin-top: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #4a4a4a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN PRINCIPAL */
+.bienvenida {
+    text-align: center;
+}
+
+.bienvenida img {
+    width: 80%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* DESTINOS */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: #fdfbf7;
+    width: 30%;
+    min-width: 220px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    color: #5c3a42;
+    margin: 10px;
+}
+
+/* PAQUETES */
+.paquetes {
+    text-align: center;
+}
+
+.paquetes h3 {
+    color: #666666;
+    margin-top: 20px;
+}
+
+/* PROMOCIONES */
+#promociones {
+    background-color: #d9f0f3;
+    text-align: center;
+}
+
+#promociones h3 {
+    color: #666666;;
+    font-size: 25px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #2c2c2c;
+    color: #f1f1f1;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 10px;
+}
+
+.redes a {
+    color: #cccccc;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.redes a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        padding: 10px;
+    }
+
+    .bienvenida img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
